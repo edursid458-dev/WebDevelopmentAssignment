@@ -3,11 +3,134 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web Development Assignment</title>
+  <title>Full Stack Development Assignment | SIDHIT</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      background: #f6f8fb;
+      line-height: 1.6;
+    }
+    header {
+      background: #123a6d;
+      color: #ffffff;
+      padding: 42px 24px;
+      text-align: center;
+    }
+    header p { margin: 6px 0 0; color: #dbeafe; }
+    header h1 { margin: 0; font-size: 2.2rem; }
+    nav {
+      background: #ffffff;
+      border-bottom: 1px solid #d8e0ec;
+      padding: 12px 24px;
+      text-align: center;
+    }
+    nav a {
+      color: #123a6d;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: 700;
+    }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 960px; margin: 32px auto; padding: 0 20px; }
+    section {
+      background: #ffffff;
+      border: 1px solid #d8e0ec;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 14px rgba(18, 58, 109, 0.06);
+    }
+    h2 { color: #123a6d; margin-top: 0; }
+    ul { padding-left: 22px; }
+    .student-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .student-grid div {
+      background: #eef4ff;
+      border: 1px solid #c9d8f5;
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .student-grid strong { display: block; color: #123a6d; }
+    footer {
+      text-align: center;
+      color: #64748b;
+      padding: 22px 16px;
+      font-size: 0.95rem;
+    }
+    footer a { color: #123a6d; }
+    @media (max-width: 640px) {
+      header h1 { font-size: 1.7rem; }
+      nav a { display: inline-block; margin: 6px 10px; }
+    }
+  </style>
 </head>
 <body>
-  <h1>Web Development Assignment</h1>
-  <p>This repository contains a basic HTML webpage created for the Git and GitHub practical assignment.</p>
-  <p>Updated: added a second paragraph to demonstrate committing and pushing changes.</p>
+  <header>
+    <h1>Full Stack Development Assignment</h1>
+    <p>Chandigarh University | B.E. Computer Science &amp; Engineering</p>
+  </header>
+
+  <nav aria-label="Assignment sections">
+    <a href="#about">About</a>
+    <a href="#objectives">Learning Objectives</a>
+    <a href="#technologies">Technologies</a>
+    <a href="#scope">Assignment Scope</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>Student Details</h2>
+      <div class="student-grid">
+        <div><strong>Name</strong>SIDHIT</div>
+        <div><strong>UID</strong>23BCS11531</div>
+        <div><strong>Semester</strong>8th Semester</div>
+        <div><strong>Section</strong>L</div>
+        <div><strong>Degree</strong>Bachelor of Engineering (B.E.)</div>
+        <div><strong>Branch</strong>Computer Science &amp; Engineering</div>
+        <div><strong>Subject</strong>Full Stack Development</div>
+        <div><strong>Subject Code</strong>23CSH-309</div>
+      </div>
+    </section>
+
+    <section id="objectives">
+      <h2>Learning Objectives</h2>
+      <ul>
+        <li>Understand the basic structure and semantics of HTML documents.</li>
+        <li>Create accessible forms and use appropriate input types and validation.</li>
+        <li>Style web pages using CSS with layouts, spacing, borders and hover effects.</li>
+        <li>Use UNIX shell commands for directory and file operations.</li>
+        <li>Manage source code using Git and publish it through GitHub.</li>
+        <li>Build simple, readable and responsive academic web pages without advanced frameworks.</li>
+      </ul>
+    </section>
+
+    <section id="technologies">
+      <h2>Technologies Covered</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>UNIX Shell Commands</li>
+        <li>Git</li>
+        <li>GitHub</li>
+        <li>GitHub Pages</li>
+      </ul>
+    </section>
+
+    <section id="scope">
+      <h2>Assignment Scope</h2>
+      <p>This repository supports the practical Git and GitHub question for the Full Stack Development assignment. The practical assignment also includes HTML webpages, HTML forms, UNIX command evidence and a CSS-styled department webpage.</p>
+      <p>The implementation intentionally uses beginner-friendly HTML and CSS only, without React, Tailwind or advanced JavaScript.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Repository: <a href="https://github.com/edursid458-dev/WebDevelopmentAssignment">github.com/edursid458-dev/WebDevelopmentAssignment</a></p>
+  </footer>
 </body>
 </html>
