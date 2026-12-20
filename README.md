@@ -81,3 +81,5 @@ gh api repos/edursid458-dev/WebDevelopmentAssignment/pages -X POST --input -
 ```
 
 Note: `gh repo create --public --source=. --remote=origin --push` is a GitHub CLI command. It combines public repository creation, `origin` remote configuration and the initial push in one step, so separate `git remote add` and first `git push -u origin main` commands were not required for this repository.
+
+Additional README and evidence updates were committed with the same `git add`, `git commit` and `git push` workflow. See the commit history for the exact messages and dates.
